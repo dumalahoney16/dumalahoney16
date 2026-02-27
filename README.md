@@ -19,7 +19,7 @@
 🛠️ Tech Stack
 💻 Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=java,python,js" />
+  <img src="https://skillicons.dev/icons?i=java,python,js,c" />
 </p>
 
 🌐 Web Development
@@ -29,25 +29,8 @@
 
 🗄️ Database
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql" />
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
 </p>
-
----
-
-📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dumalahoney16&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dumalahoney16&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-</p>
-
----
-📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dumalahoney16&theme=tokyo-night&hide_border=true"/>
-</p>
-
 ---
 
 🚀 Featured Projects
@@ -61,7 +44,6 @@
 ---
 
 🌐 Connect With Me
-
 <p align="center">
   <a href="https://linkedin.com/in/dumala-honey-4a0b57343">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
