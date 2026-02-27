@@ -32,17 +32,6 @@
   <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
 </p>
 ---
-
-🚀 Featured Projects
-
-<p align="center">
-  <a href="https://github.com/dumalahoney16/House_price-and-Loan_cost-prediction">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=dumalahoney16&repo=House_price-and-Loan_cost-prediction&theme=tokyonight&hide_border=true"/>
-  </a>
-</p>
-
----
-
 🌐 Connect With Me
 <p align="center">
   <a href="https://linkedin.com/in/dumala-honey-4a0b57343">
